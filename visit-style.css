@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:wght@400;500&display=swap');
+
+:root {
+  --ink: #28312c;
+  --sage: #63786a;
+  --paper: #f6f4ef;
+  --gold: #b69b70;
+}
+
+ * { 
+  box-sizing: border-box;
+}
+
+ html { 
+  scroll-behavior: smooth;
+} 
+
+#movingText{
+  position:relative;
+  left:-500px;
+  opacity:0;
+}
+
+/* トップページ */
+.hero {
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 7%;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(20, 34, 28, .65),
+    rgba(20, 34, 28, .08)
+  );
+}
+
+.hero-content,
+.hero-note {
+  position: relative;
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 68px);
+  line-height: 1.45;
+  font-weight: 400;
+  letter-spacing: .08em;
+  margin: 18px 0;
+}
+
+.hero-sub {
+  font-size: 14px;
+}
+
+/* セクション共通 */
+.section {
+  padding: 90px 7%;
+}
+
+.intro {
+  text-align: center;
+  max-width: 850px;
+  margin: auto;
+}
+
+.intro h2,
+.section h2,
+.food h2 {
+  font-weight: 400;
+  font-size: clamp(27px, 4vw, 42px);
+  letter-spacing: .07em;
+}
+
+.intro p:not(.eyebrow) {
+  font-size: 14px;
+  color: #66716b;
+}
+
+/* 地域絞り込みボタン */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.add:hover {
+  background: var(--sage);
+  color: white;
+}
+
+/* 京都の食背景色 */
+  .food { 
+  background: #e8e8df;
+  display: grid;
+
+}
+
+.food-image {
+  min-height: 420px;
+  background: url('https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=1200&q=85')
+    center/cover;
+} 
+
+.food-copy {
+  max-width: 480px;
+}
+
+.food-copy p {
+  font-size: 14px;
+}
+
+.food-copy li {
+  font-size: 14px;
+  margin: 8px 0;
+} 
+
+#footer{
+ text-align: center;
+}
+
+
